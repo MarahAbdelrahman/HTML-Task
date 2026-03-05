@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+table, th, td {
+  border: 1px solid;
+}
+</style>
+</head>
+<body>
+
+<h2>Add a border to a table:</h2>
+
+<table>
+  <tr >
+    <th rowspan="2">Row1-2,col1</th>
+    <th>Row1-,col2</th>
+    <th>Row1-,col3</th>
+    <th>Row1-,col4</th>
+  </tr>
+  
+  <tr>
+    <td rowspan="2" colspan="2">
+    Row 2-3,col2-3</td>
+    <td >Row2,col4</td>
+  </tr>
+  
+  <tr>
+    <td >Row3,col1 </td>
+    <td >Row3,col4</td>
+  </tr>
+  
+  <tr>
+    <td >Row4,col1 </td>
+    <td >Row4,col2</td>
+    <td colspan="2">Row4,col3-4</td>
+  </tr>
+</table>
+
+</body>
+</html>
